@@ -12,31 +12,43 @@ export default function HallOfFamePage() {
   }
 
   const hallOfFameNames: string[] = [
+    'Aaron and Daniel Kalb',
     'Ben Zimmer',
+    'Brandon Peterson',
+    'Charles Thomson',
     'Chris Haimson',
     'Christopher Bow',
     'Circles All the Way Down (Summer Herrick & Jonathan McCue)',
     'Dan Katz',
+    'Ellena Doe & Anita ZC',
     'Ellie and Ronnie Kon',
+    'EnGnE',
+    'Erin Lenberg',
     'Escape Room-antics (Jonathan and Sarah Mendez)',
     'Foggy Brume',
+    'Glenda Gertz',
+    'Jack Archer',
     'Jason Patterson',
     'Jayden Browne',
     'Joseph Echt',
     'Kristian Quino',
     'Michael Steer',
+    'Nate Perkins',
     'Richard Kalustian',
+    'Shadman Asif',
     'Stitch \'n Share (Seth Rotkin and Karen Share)',
     'Suzanne Britton',
     'Sylvain Brugnot',
+    'Tamara Brenner',
     'Tamas Toth',
     'Team Palmford',
+    'Team: [Redacted]',
+    'The Krawitz Family',
     'Toast',
     'Viktor Wyot',
     'Vulgar Boatmen (Greg Pliska, Guy Jacobson, Laura Pliska, Felicia Yue)',
     'Yossi Fendel',
-    'Zachari Dahran',
-    'Shadman Asif'
+    'Zachari Dahran'
   ];
 
   return (
