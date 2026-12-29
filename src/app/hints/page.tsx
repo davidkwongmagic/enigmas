@@ -327,7 +327,7 @@ const hintsData: Record<string, HintData> = {
       },
       {
         title: "Hint 6",
-        content: "A star in PLI means there is no star in the blank space at the bottom of the central area. This means there is a starin one of EXC/ITE, and thus not a star in SUR/ETO just above it. So, there must be a star in one of PON/DIS just above that. Since we already have another star in Row 5, the rest of Row 5 is eliminated, and the second star in the Bear Habitat area must go in the empty space at the bottom of that area, eliminating more stars in the region below it. There now cannot be a star in the EXC in the center area, because it would eliminate 3 of the 5 spaces left in the Waterbock area, and we would not be able to place 2 non-touching stars there. So, we can place a star in ITE. That is 2 stars in column 7, so the 2 stars in column 6 are in one of MIT/COM and in PON."
+        content: "A star in PLI means there is no star in the blank space at the bottom of the central area. This means there is a star in one of EXC/ITE, and thus not a star in SUR/ETO just above it. So, there must be a star in one of PON/DIS just above that. Since we already have another star in Row 5, the rest of Row 5 is eliminated, and the second star in the Bear Habitat area must go in the empty space at the bottom of that area, eliminating more stars in the region below it. There now cannot be a star in the EXC in the center area, because it would eliminate 3 of the 5 spaces left in the Waterbock area, and we would not be able to place 2 non-touching stars there. So, we can place a star in ITE. That is 2 stars in column 7, so the 2 stars in column 6 are in one of MIT/COM and in PON."
       },
       {
         title: "Hint 7",
@@ -339,7 +339,7 @@ const hintsData: Record<string, HintData> = {
       },
       {
         title: "Hint 9",
-        content: "The second star in the Snakes area is now confined to DAN or LOC, eliminating a star in TER or BED next to those sauares. That requires a star in MAT, which in turn requires a star in DAN. There are now 2 stars in the next-to-last column, eliminating the rest of it, meaning the second star in the Sloths area must go in LIE."
+        content: "The second star in the Snakes area is now confined to DAN or LOC, eliminating a star in TER or BED next to those squares. That requires a star in MAT, which in turn requires a star in DAN. There are now 2 stars in the next-to-last column, eliminating the rest of it, meaning the second star in the Sloths area must go in LIE."
       },
       {
         title: "Hint 10",
