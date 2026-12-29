@@ -35,7 +35,8 @@ export default function HallOfFamePage() {
     'Viktor Wyot',
     'Vulgar Boatmen (Greg Pliska, Guy Jacobson, Laura Pliska, Felicia Yue)',
     'Yossi Fendel',
-    'Zachari Dahran'
+    'Zachari Dahran',
+    'Shadman Asif'
   ];
 
   return (
